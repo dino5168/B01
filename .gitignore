@@ -1,0 +1,63 @@
+# Python 虛擬環境
+.venv/
+venv/
+env/
+ENV/
+.virtualenv/
+
+# Python 編譯檔案
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 環境變數和敏感資訊
+.env
+.env.*
+!.env.example    # 但允許 .env.example 被 commit
+
+# IDE 相關
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store        # macOS
+
+# 測試和覆蓋率
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+
+# 建置和發布
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# 日誌檔案
+*.log
+
+# 資料庫
+*.db
+*.sqlite
+*.sqlite3
+
+# 臨時檔案
+*.tmp
+*.bak
+*.swp
+
+# 機器學習模型 (視情況)
+*.h5
+*.pkl
+*.pth
+models/
+
+# 資料集 (視情況)
+data/
+dataset/

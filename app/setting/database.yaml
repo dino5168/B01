@@ -1,0 +1,37 @@
+# sysini/database.yaml
+databases:
+  default:
+    driver: postgresql
+    host: localhost
+    port: 5432
+    database: main_db
+    user: main_user
+    password: secure_password
+    pool_size: 10
+    timeout: 30
+
+  analytics:
+    driver: postgresql
+    host: analytics-db.example.com
+    port: 5432
+    database: analytics_db
+    user: analytics_user
+    password: analytics_password
+    pool_size: 5
+    timeout: 30
+
+  reporting:
+    driver: postgresql
+    host: reporting-db.example.com
+    port: 5432
+    database: reporting_db
+    user: reporting_user
+    password: reporting_password
+    pool_size: 5
+    timeout: 30
+
+# 可選，設定全域連線選項
+options:
+  echo_sql: true          # 是否打印 SQL
+  max_retries: 3          # 連線失敗重試次數
+  ssl_mode: require        # 是否啟用 SSL

@@ -1,0 +1,11 @@
+# sql/postgres/user.sql.yaml
+user.get_by_id: |
+  SELECT *
+  FROM users
+  WHERE id = :id
+
+user.list: |
+  SELECT *
+  FROM users
+  ORDER BY created_at DESC
+  LIMIT 1000;
